@@ -179,14 +179,15 @@ This is a repo that shares a lot of the great links I have collected on how to a
 ## Security & Red Teaming
 
 - **[Agent Approve](https://www.agentapprove.com/)** — *Approval gates for destructive commands issued by AI coding agents.*
-- **[Tracekit](https://github.com/Cygnux-Labs/Tracekit)** — *Tamper-evident tracing, policy gates, and cross-checks for AI agents — signs every tool call and decision into a hash chain, produces one offline-verifiable `.tkb` file per run. Integrates with Claude Code, OpenAI Agents SDK, LangChain/LangGraph, MCP, and more.* ⭐ 602 [Python]
 - **[Agentic Bug Hunter](https://github.com/Awarexone/Agentic-Bug-Hunter)** — *AI-powered bug bounty toolkit that runs recon, vulnerability testing, and validation gates in your terminal, then writes submission-ready reports for HackerOne, Bugcrowd, and Immunefi.* ⭐ 4.4k [Python]
-- **[SkillSpector](https://github.com/NVIDIA/SkillSpector)** — *NVIDIA's security scanner for AI agent skills — detects vulnerabilities, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before install.* ⭐ 15.9k [Python]
-- **[Snyk MCP Cheat Sheet](https://snyk.io/articles/snyk-mcp-cheat-sheet/)** — *Practical guide to the Snyk MCP Server — install, configure (stdio/SSE), and run security scans (Code, SCA, IaC) autonomously from AI coding assistants like Claude Code, Cursor, Copilot, and Windsurf.*
-- **[Security Audit Skill](https://github.com/cloudflare/security-audit-skill)** — *Cloudflare's coding-agent skill for multi-phase security audits with independently verified, machine-readable findings.* ⭐ 3.6k [JavaScript]
 - **[FailproofAI](https://github.com/FailproofAI/failproofai)** — *Observability and policy enforcement for AI agent harnesses — captures every run, enforces 40 built-in reliability policies, and provides a local dashboard with no account required.* ⭐ 1.2k [TypeScript]
 - **[Iron Proxy](https://github.com/paradigmxyz/iron-proxy)** — *Default-deny egress firewall with secret injection, audit trails, and SSRF protection.*
 - **[Pi Guardrails](https://github.com/aliou/pi-guardrails)** — *Security hooks for Pi — prevents agents from reading secrets, writing protected files, accessing paths outside the workspace, or running dangerous shell commands. Four extensions for file protection, path access control, permission gating, and Herdr integration.* ⭐ 294 [TypeScript]
+- **[prodsec-skills](https://github.com/RedHatProductSecurity/prodsec-skills)** — *Red Hat's collection of security skills for AI coding assistants — encodes input/output sanitization, fuzzing, differential review, and other best practices as SKILL.md files that Claude Code, Cursor, Copilot, and other assistants consume directly while writing and auditing code.* ⭐ 198 [Python]
+- **[Security Audit Skill](https://github.com/cloudflare/security-audit-skill)** — *Cloudflare's coding-agent skill for multi-phase security audits with independently verified, machine-readable findings.* ⭐ 3.6k [JavaScript]
+- **[SkillSpector](https://github.com/NVIDIA/SkillSpector)** — *NVIDIA's security scanner for AI agent skills — detects vulnerabilities, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before install.* ⭐ 15.9k [Python]
+- **[Snyk MCP Cheat Sheet](https://snyk.io/articles/snyk-mcp-cheat-sheet/)** — *Practical guide to the Snyk MCP Server — install, configure (stdio/SSE), and run security scans (Code, SCA, IaC) autonomously from AI coding assistants like Claude Code, Cursor, Copilot, and Windsurf.*
+- **[Tracekit](https://github.com/Cygnux-Labs/Tracekit)** — *Tamper-evident tracing, policy gates, and cross-checks for AI agents — signs every tool call and decision into a hash chain, produces one offline-verifiable `.tkb` file per run. Integrates with Claude Code, OpenAI Agents SDK, LangChain/LangGraph, MCP, and more.* ⭐ 602 [Python]
 
 ## Model Serving & Inference
 
