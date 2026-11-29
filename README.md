@@ -126,6 +126,7 @@ This is a repo that shares a lot of the great links I have collected on how to a
 
 ## MCP Servers & Tools
 
+- **[Blitz](https://github.com/h3ma209/blitz)** — *Lightweight Rust API client with a built-in 42-tool MCP server — lets Cursor, Claude, and other agents call your APIs from a local workbench with macOS Keychain secrets, Git-native sync, and zero cloud accounts. Postman alternative at ~10MB CLI / ~200MB GUI.* ⭐ 56 [Rust]
 - **[Context Forge](https://github.com/IBM/mcp-context-forge)** — *Gateway, registry, and proxy for MCP, A2A, REST, and gRPC APIs.*
 - **[Context Mode](https://github.com/mksglu/context-mode)** — *MCP server that sandboxes tool output to cut context window usage by 98%, persists session memory across compaction, enforces routing, and reduces output-token filler — supports 17 platforms including Claude Code, Codex, Cursor, Copilot, and more.* ⭐ 20.3k [TypeScript]
 - **[GraphJin](https://github.com/dosco/graphjin)** — *Compiler and runtime that gives AI agents one governed graph over databases, files, APIs, and code via GraphQL + MCP — agents discover before acting, validate queries, and every answer is checked against an execution ledger.* ⭐ 3.2k [Go]
