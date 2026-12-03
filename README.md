@@ -75,6 +75,7 @@ This is a repo that shares a lot of the great links I have collected on how to a
 ### Creation & Optimization
 
 - **[book-to-skill](https://github.com/virgiliojr94/book-to-skill)** — *Turn technical book PDFs into structured agent skills.*
+- **[Ratchet](https://github.com/itsthecsguy/ratchet)** — *Typecheck and enforce AI agent skills deterministically — turns CLAUDE.md, AGENTS.md, and SKILL.md guardrails into rules that lint in ~36ms and block violations at tool-call time in ~1.8ms. Single 5MB Rust binary, offline, zero API keys, works with 9 coding-agent harnesses + Git pre-commit + CI.* ⭐ 380 [Rust]
 - **[Skill Recorder](https://github.com/microsoft/skill-recorder)** — *Microsoft desktop app that records on-screen work sessions and uses the GitHub Copilot SDK to reconstruct them as an intent + ordered steps, then generates reusable Skills or Automations for Microsoft Autopilots.* ⭐ 4.4k [TypeScript]
 - **[SkillClaw](https://github.com/AMAP-ML/SkillClaw)** — *Agentic evolver for improving skills collectively through automated iteration.*
 - **[SkillOpt](https://microsoft.github.io/SkillOpt/)** — *Microsoft Research project for optimizing natural-language skill documents through rollouts, reflection, bounded edits, and validation.*
