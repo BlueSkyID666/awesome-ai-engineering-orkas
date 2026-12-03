@@ -195,6 +195,7 @@ This is a repo that shares a lot of the great links I have collected on how to a
 - **[SkillSpector](https://github.com/NVIDIA/SkillSpector)** — *NVIDIA's security scanner for AI agent skills — detects vulnerabilities, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before install.* ⭐ 15.9k [Python]
 - **[Snyk MCP Cheat Sheet](https://snyk.io/articles/snyk-mcp-cheat-sheet/)** — *Practical guide to the Snyk MCP Server — install, configure (stdio/SSE), and run security scans (Code, SCA, IaC) autonomously from AI coding assistants like Claude Code, Cursor, Copilot, and Windsurf.*
 - **[Tracekit](https://github.com/Cygnux-Labs/Tracekit)** — *Tamper-evident tracing, policy gates, and cross-checks for AI agents — signs every tool call and decision into a hash chain, produces one offline-verifiable `.tkb` file per run. Integrates with Claude Code, OpenAI Agents SDK, LangChain/LangGraph, MCP, and more.* ⭐ 602 [Python]
+- **[varlock](https://github.com/dmno-dev/varlock)** — *AI-safe .env management — gives coding agents the schema and context they need from your environment variables while keeping actual secret values locked away from the model. Works across 9+ coding-agent harnesses with native hooks, Git pre-commit, and CI.* ⭐ 5.2k [TypeScript]
 
 ## Model Serving & Inference
 
