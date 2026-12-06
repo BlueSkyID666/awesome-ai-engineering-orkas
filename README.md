@@ -157,6 +157,7 @@ This is a repo that shares a lot of the great links I have collected on how to a
 ## Knowledge, Memory & Retrieval
 
 - **[Chunkr](https://github.com/lumina-ai-inc/chunkr)** — *Vision infrastructure for converting complex documents, PDFs, images, and scans into structured LLM-ready data.*
+- **[claude-mem](https://github.com/thedotmack/claude-mem)** — *Persistent context across sessions for every AI agent — captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode, and more.* ⭐ 121.9k [TypeScript]
 - **[Engraphis](https://engraphis.com/)** — *Local-first memory engine with durable scoped memory and hybrid vector, keyword, and graph recall.*
 - **[Hippo Memory](https://github.com/kitfunso/hippo-memory)** — *Biologically-inspired agent memory layer — hippocampal decay, retrieval strengthening, and consolidation in a zero-dependency SQLite store shared across Claude Code, Codex, Cursor, and any MCP client.* ⭐ 728 [TypeScript]
 - **[mnem](https://github.com/uranid/mnem)** — *Git for AI agent knowledge — a persistent, versioned memory layer with hybrid GraphRAG retrieval that runs entirely offline. Commit, branch, and diff knowledge the way you do code, with a CLI, HTTP API, and Python SDK.* ⭐ 207 [Rust]
